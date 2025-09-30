@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>MotoPartsFinder - My Account</title>
+
+ 		<!-- Google font -->
+ 		<link href="https://fonts.googleapis.com/css?family=Montserrat:400,500,700" rel="stylesheet">
+
+ 		<!-- Bootstrap -->
+ 		<link type="text/css" rel="stylesheet" href="css/bootstrap.min.css"/>
+
+ 		<!-- Slick -->
+ 		<link type="text/css" rel="stylesheet" href="css/slick.css"/>
+ 		<link type="text/css" rel="stylesheet" href="css/slick-theme.css"/>
+
+ 		<!-- nouislider -->
+ 		<link type="text/css" rel="stylesheet" href="css/nouislider.min.css"/>
+
+ 		<!-- Font Awesome Icon -->
+ 		<link rel="stylesheet" href="css/font-awesome.min.css">
+
+ 		<!-- Custom stlylesheet -->
+ 		<link type="text/css" rel="stylesheet" href="css/style.css"/>
+	</head>
+	<body>
+		<!-- HEADER -->
+		<header>
+			<!-- TOP HEADER -->
+			<div id="top-header">
+				<div class="container">
+					<ul class="header-links pull-left">
+						<li><a href="#"><i class="fa fa-tags"></i> SELL</a></li>
+						<li><a href="#"><i class="fa fa-support"></i> HELP CENTER</a></li>
+						<li><a href="#"><i class="fa fa-info-circle"></i> ABOUT US</a></li>
+						<li><a href="#"><i class="fa fa-envelope"></i> CONTACT US</a></li>
+						<li><a href="#"><i class="fa fa-sign-in"></i> LOGIN</a></li>
+						<li><a href="#"><i class="fa fa-user-plus"></i> SIGNUP</a></li>
+					</ul>
+					<ul class="header-links pull-right">
+						<li><a href="#"><i class="fa fa-user-o"></i> My Account</a></li>
+					</ul>
+				</div>
+			</div>
+			<!-- /TOP HEADER -->
+
+			<!-- MAIN HEADER -->
+			<div id="header">
+				<div class="container">
+					<div class="row">
+						<!-- LOGO -->
+						<div class="col-md-3">
+							<div class="header-logo">
+								<a href="#" class="logo">
+									<img src="./img/logo.png" alt="">
+								</a>
+							</div>
+						</div>
+						<!-- /LOGO -->
+
+						<!-- SEARCH BAR -->
+						<div class="col-md-6">
+							<div class="header-search">
+								<form action="search.php" method="GET">
+      								<input type="text" class="input" name="q" placeholder="Search products here..." required>
+     								<button type="submit" class="search-btn">Search</button>
+   								</form>
+							</div>
+						</div>
+						<!-- /SEARCH BAR -->
+
+						<!-- ACCOUNT -->
+						<div class="col-md-3 clearfix">
+							<div class="header-ctn">
+								<!-- Wishlist -->
+								<div>
+									<a href="#">
+										<i class="fa fa-heart-o"></i>
+										<span>Your Wishlist</span>
+										<div class="qty">2</div>
+									</a>
+								</div>
+								<!-- /Wishlist -->
+
+								<!-- Cart -->
+								<div class="dropdown">
+									<a class="dropdown-toggle" data-toggle="dropdown" aria-expanded="true">
+										<i class="fa fa-shopping-cart"></i>
+										<span>Your Cart</span>
+										<div class="qty">3</div>
+									</a>
+									<div class="cart-dropdown">
+										<div class="cart-list">
+											<div class="product-widget">
+												<div class="product-img">
+													<img src="./img/product01.png" alt="">
+												</div>
+												<div class="product-body">
+													<h3 class="product-name"><a href="#">product name goes here</a></h3>
+													<h4 class="product-price"><span class="qty">1x</span>$980.00</h4>
+												</div>
+												<button class="delete"><i class="fa fa-close"></i></button>
+											</div>
+										</div>
+										<div class="cart-summary">
+											<small>3 Item(s) selected</small>
+											<h5>SUBTOTAL: $2940.00</h5>
+										</div>
+										<div class="cart-btns">
+											<a href="#">View Cart</a>
+											<a href="#">Checkout <i class="fa fa-arrow-circle-right"></i></a>
+										</div>
+									</div>
+								</div>
+								<!-- /Cart -->
+
+								<!-- Menu Toogle -->
+								<div class="menu-toggle">
+									<a href="#"><i class="fa fa-bars"></i><span>Menu</span></a>
+								</div>
+								<!-- /Menu Toogle -->
+							</div>
+						</div>
+						<!-- /ACCOUNT -->
+					</div>
+				</div>
+			</div>
+			<!-- /MAIN HEADER -->
+		</header>
+		<!-- /HEADER -->
+
+		<!-- 
+		<nav id="navigation">
+			<div class="container">
+				<div id="responsive-nav">
+					<ul class="main-nav nav navbar-nav">
+						<li><a href="#">Home</a></li>
+						<li><a href="#">Categories</a></li>
+						<li><a href="#">Shop</a></li>
+						<li><a href="#">Products</a></li>
+					</ul>
+				</div>
+			</div>
+		</nav>-->
+
+		<!-- PAGE TITLE -->
+<div class="section" style="padding:20px 0; background:#f8f8f8; border-bottom:1px solid #eee;">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-12">
+				<h2 style="font-weight:700; margin:0; text-align:left;">My Account</h2>
+			</div>
+		</div>
+	</div>
+</div>
+<!-- /PAGE TITLE -->
+
+
+		<!-- ACCOUNT SECTION -->
+		<div class="section">
+			<div class="container">
+				<div class="row">
+					<!-- Sidebar -->
+					<div class="col-md-3">
+						<div class="list-group">
+							<a href="#dashboard" class="list-group-item active" data-toggle="tab">Dashboard</a>
+							<a href="#orders" class="list-group-item" data-toggle="tab">Orders</a>
+							<a href="#wishlist" class="list-group-item" data-toggle="tab">Wishlist</a>
+							<a href="#addresses" class="list-group-item" data-toggle="tab">Addresses</a>
+							<a href="#settings" class="list-group-item" data-toggle="tab">Account Settings</a>
+							<a href="logout.php" class="list-group-item text-danger">Logout</a>
+						</div>
+					</div>
+					<!-- /Sidebar -->
+
+					<!-- Content -->
+					<div class="col-md-9">
+						<div class="tab-content">
+							<!-- Dashboard -->
+							<div class="tab-pane fade in active" id="dashboard">
+								<h3 class="title">Welcome, Janice!</h3>
+								<p>From your account dashboard you can view your recent orders, manage shipping/billing addresses, and edit your password and account details.</p>
+							</div>
+
+							<!-- Orders -->
+							<div class="tab-pane fade" id="orders">
+								<h3 class="title">My Orders</h3>
+								<table class="table table-bordered">
+									<thead>
+										<tr>
+											<th>Order #</th>
+											<th>Date</th>
+											<th>Status</th>
+											<th>Total</th>
+											<th>Action</th>
+										</tr>
+									</thead>
+									<tbody>
+										<tr>
+											<td>#1001</td>
+											<td>2025-09-25</td>
+											<td><span class="label label-success">Delivered</span></td>
+											<td>₱2,500</td>
+											<td><a href="#" class="btn btn-xs btn-primary">View</a></td>
+										</tr>
+										<tr>
+											<td>#1002</td>
+											<td>2025-09-28</td>
+											<td><span class="label label-warning">Pending</span></td>
+											<td>₱1,200</td>
+											<td><a href="#" class="btn btn-xs btn-primary">View</a></td>
+										</tr>
+									</tbody>
+								</table>
+							</div>
+
+							<!-- Wishlist -->
+							<div class="tab-pane fade" id="wishlist">
+								<h3 class="title">My Wishlist</h3>
+								<ul class="list-group">
+									<li class="list-group-item d-flex justify-content-between align-items-center">
+										Yamaha Brake Pads
+										<button class="btn btn-xs btn-success">Add to Cart</button>
+									</li>
+									<li class="list-group-item d-flex justify-content-between align-items-center">
+										Honda Oil Filter
+										<button class="btn btn-xs btn-success">Add to Cart</button>
+									</li>
+								</ul>
+							</div>
+
+							<!-- Addresses -->
+							<div class="tab-pane fade" id="addresses">
+								<h3 class="title">My Addresses</h3>
+								<p><strong>Default Shipping Address:</strong></p>
+								<p>Janice Antipuesto <br> Davao City, Philippines <br> +63 912 345 6789</p>
+								<a href="#" class="btn btn-sm btn-primary">Edit Address</a>
+								<a href="#" class="btn btn-sm btn-success">Add New Address</a>
+							</div>
+
+							<!-- Settings -->
+							<div class="tab-pane fade" id="settings">
+								<h3 class="title">Account Settings</h3>
+								<form>
+									<div class="form-group">
+										<label>Current Password</label>
+										<input type="password" class="form-control" placeholder="Enter current password">
+									</div>
+									<div class="form-group">
+										<label>New Password</label>
+										<input type="password" class="form-control" placeholder="Enter new password">
+									</div>
+									<div class="form-group">
+										<label>Confirm New Password</label>
+										<input type="password" class="form-control" placeholder="Confirm new password">
+									</div>
+									<button type="submit" class="btn btn-primary">Update Password</button>
+								</form>
+							</div>
+						</div>
+					</div>
+					<!-- /Content -->
+				</div>
+			</div>
+		</div>
+		<!-- /ACCOUNT SECTION -->
+
+		<!-- NEWSLETTER -->
+		<div id="newsletter" class="section">
+			<div class="container">
+				<div class="row">
+					<div class="col-md-12">
+						<div class="newsletter">
+							<p>Sign Up for the <strong>NEWSLETTER</strong></p>
+							<form>
+								<input class="input" type="email" placeholder="Enter Your Email">
+								<button class="newsletter-btn"><i class="fa fa-envelope"></i> Subscribe</button>
+							</form>
+							<ul class="newsletter-follow">
+								<li><a href="#"><i class="fa fa-facebook"></i></a></li>
+								<li><a href="#"><i class="fa fa-twitter"></i></a></li>
+								<li><a href="#"><i class="fa fa-instagram"></i></a></li>
+								<li><a href="#"><i class="fa fa-pinterest"></i></a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- /NEWSLETTER -->
+
+		<!-- FOOTER -->
+		<footer id="footer">
+			<div class="section">
+				<div class="container">
+					<div class="row">
+						<div class="col-md-3 col-xs-6">
+							<div class="footer">
+								<h3 class="footer-title">About Us</h3>
+								<p>MotoPartsFinder is a web-based motor parts search and transaction platform dedicated to helping riders in Davao City find the right parts quickly and efficiently.</p>
+								<ul class="footer-links">
+									<li><a href="#"><i class="fa fa-map-marker"></i>Ecoland Drive, Matina, Davao City</a></li>
+									<li><a href="#"><i class="fa fa-phone"></i>+09678763439</a></li>
+									<li><a href="#"><i class="fa fa-envelope-o"></i>MotoPartsFinder@email.com</a></li>
+								</ul>
+							</div>
+						</div>
+
+						<div class="col-md-3 col-xs-6">
+							<div class="footer">
+								<h3 class="footer-title">Categories</h3>
+								<ul class="footer-links">
+									<li><a href="#">Hot deals</a></li>
+									<li><a href="#">Laptops</a></li>
+									<li><a href="#">Smartphones</a></li>
+									<li><a href="#">Cameras</a></li>
+									<li><a href="#">Accessories</a></li>
+								</ul>
+							</div>
+						</div>
+
+						<div class="clearfix visible-xs"></div>
+
+						<div class="col-md-3 col-xs-6">
+							<div class="footer">
+								<h3 class="footer-title">Information</h3>
+								<ul class="footer-links">
+									<li><a href="#">About Us</a></li>
+									<li><a href="#">Contact Us</a></li>
+									<li><a href="#">Privacy Policy</a></li>
+									<li><a href="#">Orders and Returns</a></li>
+									<li><a href="#">Terms & Conditions</a></li>
+								</ul>
+							</div>
+						</div>
+
+						<div class="col-md-3 col-xs-6">
+							<div class="footer">
+								<h3 class="footer-title">Service</h3>
+								<ul class="footer-links">
+									<li><a href="#">My Account</a></li>
+									<li><a href="#">View Cart</a></li>
+									<li><a href="#">Wishlist</a></li>
+									<li><a href="#">Track My Order</a></li>
+									<li><a href="#">Help</a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div id="bottom-footer" class="section">
+				<div class="container">
+					<div class="row">
+						<div class="col-md-12 text-center">
+							<ul class="footer-payments">
+								<li><a href="#"><i class="fa fa-cc-visa"></i></a></li>
+								<li><a href="#"><i class="fa fa-credit-card"></i></a></li>
+								<li><a href="#"><i class="fa fa-cc-paypal"></i></a></li>
+								<li><a href="#"><i class="fa fa-cc-mastercard"></i></a></li>
+							</ul>
+							<span class="copyright">
+								Copyright &copy;<script>document.write(new Date().getFullYear());</script> 
+								All rights reserved | Made by <a href="#">Antipuesto & Oclida</a>
+							</span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+		<!-- /FOOTER -->
+
+		<!-- jQuery Plugins -->
+		<script src="js/jquery.min.js"></script>
+		<script src="js/bootstrap.min.js"></script>
+		<script src="js/slick.min.js"></script>
+		<script src="js/nouislider.min.js"></script>
+		<script src="js/jquery.zoom.min.js"></script>
+		<script src="js/main.js"></script>
+	</body>
+</html>
